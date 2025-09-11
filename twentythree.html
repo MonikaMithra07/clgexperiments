@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Forms</title>
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <td><label>Firstname:</label></td>
+                <td><input type="text" name="fn"></td>
+            </tr>
+            <tr>
+                <td><label>Lastname:</label></td>
+                <td><input type="text" name="ln"></td>
+            </tr>
+            <tr>
+                <td><label>Address:</label></td>
+                <td><textarea rows="4" cols="25"></textarea></td>
+            </tr>
+            <tr>
+                <td><label>Choose your Gender:</label></td>
+                <td>
+                    <input type="radio" name="gender" value="male" id="male">
+                    <label for="male">Male</label><br>
+                    <input type="radio" name="gender" value="female" id="female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Email:</label></td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td><label>Hobbies:</label></td>
+                <td>
+                    <input type="checkbox" name="hb1" value="reading"><label>Reading</label>
+                    <input type="checkbox" name="hb2" value="writing"><label>Writing</label>
+                    <input type="checkbox" name="hb3" value="dancing"><label>Dancing</label>
+                </td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Submit"></td>
+                <td><input type="reset" value="Reset"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="button" onclick="alert('Hello world!')" value="Click Me!">
+                </td>
+            </tr>
+            <tr>
+                <td><label>CHoose your colour</label></td>
+                <td><input type="black"</td>
+            </tr>
+            <tr>
+                <td><label>Date of birth:</label></td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+            <tr>
+                <td> <label for="datemax">Enter a date before 1980-01-01:</label></td>
+                <td><input type="date" id="datemax" name="datemax" max="1979-12-31"</td>
+            </tr>
+            <tr>
+                <td> <label for="datemin">Enter a date after 2000-01-01:</label></td>
+                <td> <input type="date" id="datemin" name="datemin" min="2000-01-02"></td>
+            </tr>
+            <tr>
+                <td><label>Date and Time</label></td>
+                <td><input type="datetime-local" name=""dnt"></td>
+            </tr>
+            <tr>
+                <td><label>File upload:</label></td>
+                <td><input type="file" name="file"></td>
+            </tr>
+
+            <br>
+            <tr>
+                <td><input type="submit" value="Submit"></td>
+                <td><input type="reset" value="Reset"></td>
+            </tr>
+            <tr>
+                <td><label>Hidden field:</label></td>
+                <td><input type="hidden" id="custid"</td>
+            </tr>
+            <tr>
+                <td><label>Month and Year:</label></td>
+                <td><input type="month" name="my"></td>
+            </tr>
+            <tr>
+                <td><label>Enter age:</label></td>
+                <td><input type="number" name="age" min="18" max="60"</td>
+            </tr>
+            <br>
+            <tr>
+                <td>select your country</td>
+                <td>
+                    <select>
+                        <option>India</option>
+                        <option>USA</option>
+                        <option>Japan</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Sample image:</label></td>
+                <td>
+                    <select>
+                        
+                    </select>
+                </td>
+            <tr><label></label></tr>
+            
+        </table>
+    </form>
+</body>
+</html>

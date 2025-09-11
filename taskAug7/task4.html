@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Styled Table Example</title>
+<style>
+  table {
+      width: 100%;
+      border-collapse: collapse;
+  }
+  td, th {
+      padding: 8px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+  }
+  tr:nth-child(even) {
+      background-color: #e0e0e0;
+  }
+  tr:hover {
+      background-color: #b8d6;
+  }
+  .buynow:hover {
+      cursor: pointer;
+      transform: scale(1.5);
+  }
+  .sticky {
+      position: sticky;
+      top: 0;
+      background: white; /* to cover content behind */
+      z-index: 1; /* keep header on top */
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <thead>
+    <tr class="sticky">
+      <th>Product</th>
+      <th>Price</th>
+      <th>Stock</th>
+      <th>Buy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Marvel T-Shirt</td>
+      <td>$20</td>
+      <td>In Stock</td>
+      <td><button class="buynow">Buy Now</button></td>
+    </tr>
+    <tr>
+      <td>Spider-Man Cap</td>
+      <td>$15</td>
+      <td>Limited</td>
+      <td><button class="buynow">Buy Now</button></td>
+    </tr>
+    <tr>
+      <td>Iron Man Action Figure</td>
+      <td>$35</td>
+      <td>Out of Stock</td>
+      <td><button class="buynow" disabled>Buy Now</button></td>
+    </tr>
+    <tr>
+      <td>Black Panther Hoodie</td>
+      <td>$45</td>
+      <td>In Stock</td>
+      <td><button class="buynow">Buy Now</button></td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
